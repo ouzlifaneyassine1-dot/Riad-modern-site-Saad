@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Démo non officielle du site des Écoles Riad, révisitée en style brutaliste.">
+  <title>Riad en relief - Démo scolaire brutaliste</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Aller au contenu</a>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Riad en relief, retour en haut">
+      <span class="brand-mark" aria-hidden="true">R</span>
+      <span class="brand-name">RIAD<small>EN RELIEF</small></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">MENU</button>
+    <nav id="site-nav" aria-label="Navigation principale">
+      <a href="#manifest">Manifeste</a>
+      <a href="#cycles">Cycles</a>
+      <a href="#vie">Vie scolaire</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Démo non officielle - Casablanca, Maroc</p>
+          <h1 id="hero-title"><span>LES ÉCOLES</span><span class="accent">RIAD</span></h1>
+          <p class="hero-lede">Une école de la maternelle au lycée, réinventée en blocs et en couleurs.</p>
+          <div class="hero-actions">
+            <a class="button button-dark" href="#cycles">Explorer les cycles <span aria-hidden="true">-&gt;</span></a>
+            <a class="button button-ghost" href="mailto:riad@ecole-riad.ma">Écrire à l'école <span aria-hidden="true">+</span></a>
+          </div>
+          <dl class="hero-stats">
+            <div><dt>12</dt><dd>ans d'expérience</dd></div>
+            <div><dt>4</dt><dd>cycles scolaires</dd></div>
+            <div><dt>1</dt><dd>communauté</dd></div>
+          </dl>
+        </div>
+
+        <div class="hero-visual">
+          <figure class="hero-photo">
+            <img src="https://www.ecole-riad.ma/wp-content/uploads/2025/05/3-2_iStock-487831366-scaled.jpg" alt="Une élève en classe, photo issue du site des Écoles Riad" width="2560" height="1707" fetchpriority="high" referrerpolicy="no-referrer">
+            <figcaption><span>01 / ÉCOLE</span><span>CASABLANCA - MA</span></figcaption>
+          </figure>
+          <div class="sticker" aria-hidden="true">MATERNELLE<br>-&gt; LYCÉE</div>
+        </div>
+      </div>
+      <div class="hero-footer">
+        <span>SCROLL POUR EXPLORER</span>
+        <span>CASABLANCA <span id="casablanca-time">--:--</span></span>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span>CURIEUX</span><span>CRÉATIFS</span><span>ENGAGÉS</span><span>EN RELIEF</span><span>RIAD</span>
+        </div>
+        <div class="marquee-group">
+          <span>CURIEUX</span><span>CRÉATIFS</span><span>ENGAGÉS</span><span>EN RELIEF</span><span>RIAD</span>
+        </div>
+      </div>
+    </div>
+
+    <section class="section manifest" id="manifest" aria-labelledby="manifest-title">
+      <div class="section-head reveal">
+        <p class="section-index">01 / MANIFESTE</p>
+        <h2 id="manifest-title">Apprendre.<br><span>Construire.</span><br>Engager.</h2>
+        <p>Une vision scolaire qui place la curiosité au centre et l'autonomie comme cap.</p>
+      </div>
+
+      <div class="manifest-grid">
+        <div class="manifest-copy reveal">
+          <p>Les Écoles Riad réunissent la maternelle, le primaire, le collège et le lycée dans un parcours continu, à Casablanca.</p>
+          <p>Sport, arts, culture, langues et activités scientifiques ou créatives complètent ce parcours pour faire grandir les talents et l'esprit d'initiative.</p>
+          <a class="text-link" href="https://www.ecole-riad.ma/valeurs-educatives/" target="_blank" rel="noopener noreferrer">Voir les valeurs sur le site source <span aria-hidden="true">+</span></a>
+        </div>
+        <div class="photo-stack reveal">
+          <figure class="stack-photo stack-photo-main">
+            <img src="https://www.ecole-riad.ma/wp-content/uploads/2020/05/08-african-girl-thinking-in-class-P9TCHYE.jpg" alt="Une élève réflexive en classe, photo issue du site source" width="768" height="512" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+          </figure>
+          <figure class="stack-photo stack-photo-small">
+            <img src="https://www.ecole-riad.ma/wp-content/uploads/2025/05/ecole-primaire-privee-420x420.jpg" alt="Des enfants lisent ensemble, photo issue du site source" width="420" height="420" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+          </figure>
+          <span class="photo-note" aria-hidden="true">PHOTO / SOURCE</span>
+        </div>
+      </div>
+
+      <div class="value-grid">
+        <article class="value-card value-yellow reveal">
+          <span class="value-number">01</span>
+          <h3>Curiosité</h3>
+          <p>Poser des questions, expérimenter et oser de nouvelles idées.</p>
+        </article>
+        <article class="value-card value-pink reveal" style="--delay: 90ms">
+          <span class="value-number">02</span>
+          <h3>Autonomie</h3>
+          <p>Gagner en confiance et apprendre à se construire.</p>
+        </article>
+        <article class="value-card value-blue reveal" style="--delay: 180ms">
+          <span class="value-number">03</span>
+          <h3>Engagement</h3>
+          <p>Agir ensemble et ouvrir son regard sur le monde.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section cycles" id="cycles" aria-labelledby="cycles-title">
+      <div class="section-head reveal">
+        <p class="section-index">02 / CYCLES</p>
+        <h2 id="cycles-title">Quatre étapes.<br><span>Un cap : l'avenir.</span></h2>
+        <p>Chaque niveau ouvre un nouveau terrain d'apprentissage.</p>
+      </div>
+
+      <div class="cycle-grid">
+        <article class="cycle-card reveal">
+          <a href="https://www.ecole-riad.ma/nos-cycles/maternelle/" target="_blank" rel="noopener noreferrer" aria-label="Découvrir le cycle maternel sur le site source">
+            <div class="cycle-photo">
+              <img src="https://www.ecole-riad.ma/wp-content/uploads/2025/07/bg-primaire.jpg" alt="Des enfants partagent un repas, photo issue du site source" width="235" height="235" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            </div>
+            <div class="cycle-body">
+              <span class="cycle-number" aria-hidden="true">01</span>
+              <h3>Maternelle</h3>
+              <p>Éveil, confiance et premiers pas vers l'autonomie.</p>
+              <span class="cycle-link">Site source <span aria-hidden="true">+</span></span>
+            </div>
+          </a>
+        </article>
+
+        <article class="cycle-card reveal" style="--delay: 90ms">
+          <a href="https://www.ecole-riad.ma/nos-cycles/primaire/" target="_blank" rel="noopener noreferrer" aria-label="Découvrir le cycle primaire sur le site source">
+            <div class="cycle-photo">
+              <img src="https://www.ecole-riad.ma/wp-content/uploads/2025/07/bg-prim.jpg" alt="Des élèves en activité collective, photo issue du site source" width="235" height="235" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            </div>
+            <div class="cycle-body">
+              <span class="cycle-number" aria-hidden="true">02</span>
+              <h3>Primaire</h3>
+              <p>Découvrir, expérimenter et construire les bases du savoir.</p>
+              <span class="cycle-link">Site source <span aria-hidden="true">+</span></span>
+            </div>
+          </a>
+        </article>
+
+        <article class="cycle-card reveal" style="--delay: 180ms">
+          <a href="https://www.ecole-riad.ma/nos-cycles/college/" target="_blank" rel="noopener noreferrer" aria-label="Découvrir le cycle collège sur le site source">
+            <div class="cycle-photo">
+              <img src="https://www.ecole-riad.ma/wp-content/uploads/2025/05/2679310-classement-des-lycees-accompagnement-eleves-766x438-1-420x420.jpeg" alt="Un enseignant accompagne un élève, photo issue du site source" width="420" height="420" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            </div>
+            <div class="cycle-body">
+              <span class="cycle-number" aria-hidden="true">03</span>
+              <h3>Collège</h3>
+              <p>Réfléchir, apprendre et prendre de la responsabilité.</p>
+              <span class="cycle-link">Site source <span aria-hidden="true">+</span></span>
+            </div>
+          </a>
+        </article>
+
+        <article class="cycle-card reveal" style="--delay: 270ms">
+          <a href="https://www.ecole-riad.ma/nos-cycles/lycee/" target="_blank" rel="noopener noreferrer" aria-label="Découvrir le cycle lycée sur le site source">
+            <div class="cycle-photo">
+              <img src="https://www.ecole-riad.ma/wp-content/uploads/2025/05/Reussir-Son-Entree-au-Lycee-Conseils-Pratiques-pour-les-Nouveaux-Lyceens.-Deux-eleves-en-seconde.jpg" alt="Un lycéen concentré en classe, photo issue du site source" width="656" height="523" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            </div>
+            <div class="cycle-body">
+              <span class="cycle-number" aria-hidden="true">04</span>
+              <h3>Lycée</h3>
+              <p>Argumenter, s'engager et préparer l'avenir.</p>
+              <span class="cycle-link">Site source <span aria-hidden="true">+</span></span>
+            </div>
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section vie" id="vie" aria-labelledby="vie-title">
+      <div class="section-head reveal">
+        <p class="section-index">03 / VIE SCOLAIRE</p>
+        <h2 id="vie-title">La classe<br><span>déboute.</span></h2>
+        <p>Projets, sorties, célébrations et activités périscolaires rythment la vie scolaire.</p>
+      </div>
+
+      <div class="gallery-wrap reveal">
+        <div class="gallery-controls">
+          <span class="gallery-title">GALERIE / 06 IMAGES</span>
+          <div class="gallery-buttons">
+            <span id="gallery-status" aria-live="polite">01 - 06</span>
+            <button type="button" data-gallery-prev aria-label="Image précédente">-</button>
+            <button type="button" data-gallery-next aria-label="Image suivante">+</button>
+          </div>
+        </div>
+        <div class="gallery" id="gallery" tabindex="0" aria-label="Galerie photos. Utilisez les flèches du clavier pour naviguer.">
+          <figure class="gallery-card">
+            <img src="https://www.ecole-riad.ma/wp-content/uploads/2025/07/college.jpg" alt="Un élève avec son cartable, photo issue du site source" width="235" height="235" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <figcaption><span>01</span> Découvrir</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <img src="https://www.ecole-riad.ma/wp-content/uploads/2025/07/bg-lycee.jpg" alt="Deux élèves ensemble, photo issue du site source" width="235" height="235" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <figcaption><span>02</span> Expérimenter</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <img src="https://www.ecole-riad.ma/wp-content/uploads/revslider/84_a_image5.jpg" alt="Objet 3D issu du site source" width="235" height="189" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <figcaption><span>03</span> Créer</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <img src="https://www.ecole-riad.ma/wp-content/uploads/revslider/84_a_image6.jpg" alt="Objet 3D issu du site source" width="235" height="189" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <figcaption><span>04</span> Innover</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <img src="https://www.ecole-riad.ma/wp-content/uploads/2025/05/bureau-lyceen-420x400.png" alt="Illustration scolaire issue du site source" width="420" height="400" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <figcaption><span>05</span> Construire</figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <img src="https://www.ecole-riad.ma/wp-content/uploads/2025/05/paroles-de-lyceens-FND-08-12-23-AVEC-DE-RETOUCHE-16-800x600-1-420x420.webp" alt="Illustration de lycéens issue du site source" width="420" height="420" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <figcaption><span>06</span> S'engager</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <span>RIAD EN RELIEF / DÉMO NON OFFICIELLE</span>
+    <span>Infos et photos : <a href="https://www.ecole-riad.ma/" target="_blank" rel="noopener noreferrer">ecole-riad.ma</a></span>
+    <span id="footer-year">2026</span>
+  </footer>
+</body>
+</html>
